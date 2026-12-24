@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EXAMHUB - An examination learning platform for ASTU Special School students.">
+    <title>EXAMHUB | ASTU Special School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><header class="header">
+    <a href="#" class="logo">EXAM<span>HUB.</span></a>
+
+    <nav class="navigation">
+        <a href="#home">Home</a>
+        <a href="#grades">Grades</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <a href="#grades" class="header-button">Explore Papers</a>
+</header>
+
+<main>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">ASTU SPECIAL SCHOOL • STUDENT PLATFORM</p>
+
+            <h1>Prepare smarter.<br>
+                <span>Perform better.</span>
+            </h1>
+
+            <p class="hero-description">
+                Your academic preparation space.
+                Access examination papers, practice questions
+                and learning solutions in one place.
+            </p>
+
+            <a href="#grades" class="primary-button">
+                Explore Your Grade →
+            </a>
+
+            <p class="hero-note">
+                Designed exclusively for ASTU Special School students.
+            </p>
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-card">
+                <p class="visual-label">YOUR LEARNING SPACE</p>
+                <h2>Learn.<br>Practice.<br>Improve.</h2>
+                <div class="visual-line"></div>
+                <p>One platform. Four grade levels.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="grades-section" id="grades">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">ACADEMIC RESOURCES</p>
+                <h2>Choose your grade.</h2>
+            </div>
+
+            <p class="section-description">
+                Select your current grade to explore
+                your academic resources.
+            </p>
+        </div>
+
+        <div class="grade-grid">
+
+            <a href="#subjects" class="grade-card"
+               onclick="selectGrade(9); return false;">
+                <span class="grade-number">01</span>
+                <h3>Grade 09</h3>
+                <p>Examination resources</p>
+                <span class="card-arrow">↗</span>
+            </a>
+
+            <a href="#subjects" class="grade-card"
+               onclick="selectGrade(10); return false;">
+                <span class="grade-number">02</span>
+                <h3>Grade 10</h3>
+                <p>Examination resources</p>
+                <span class="card-arrow">↗</span>
+            </a>
+
+            <a href="#subjects" class="grade-card"
+               onclick="selectGrade(11); return false;">
+                <span class="grade-number">03</span>
+                <h3>Grade 11</h3>
+                <p>Examination resources</p>
+                <span class="card-arrow">↗</span>
+            </a>
+
+            <a href="#subjects" class="grade-card"
+               onclick="selectGrade(12); return false;">
+                <span class="grade-number">04</span>
+                <h3>Grade 12</h3>
+                <p>Examination resources</p>
+                <span class="card-arrow">↗</span>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="subjects-section" id="subjects">
+        <p class="eyebrow">YOUR ACADEMIC SPACE</p>
+        <h2 id="selected-grade">Select a grade to begin.</h2>
+        <p id="grade-message">
+            Your subjects and examination papers will appear here.
+        </p>
+        <div id="subject-list" class="subject-list"></div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div>
+            <p class="eyebrow">ABOUT EXAMHUB</p>
+            <h2>Built for our learning community.</h2>
+        </div>
+
+        <p>
+            EXAMHUB is an academic resource platform created
+            specifically for ASTU Special School students.
+            Its goal is to make examination preparation
+            more organized, accessible and effective.
+        </p>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="#" class="logo">EXAM<span>HUB.</span></a>
+    <p>ASTU Special School Student Platform</p>
+    <p>© 2026 EXAMHUB. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
