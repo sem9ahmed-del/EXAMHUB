@@ -1,6 +1,7 @@
 // SUPABASE CONNECTION
 
 const SUPABASE_URL = "https://asahkvittgmdxkhojhxq.supabase.co/rest/v1/";
+const FUNCTION_URL = "https://asahkvittgmdxkhojhxq.supabase.co/functions/v1/smooth-worker";
 
 const SUPABASE_KEY = "sb_publishable_VT4-0YE83s9p5_qzRHuz2A_-Dn7ORiP";
 // EXAMHUB - Examination Archive
