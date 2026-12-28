@@ -156,3 +156,43 @@ function showPaperMessage(grade, subject, year, type) {
     });
 }
 
+
+// EXAMHUB ACCESS CODE VERIFICATION
+
+const accessFunctionURL = "https://asahkvittgmdxkhojhxq.supabase.co/functions/v1/smooth-worker";
+
+document.getElementById("verifyCode").addEventListener("click", async function () {
+    const code = document.getElementById("accessCode").value.trim();
+    const message = document.getElementById("accessMessage");
+
+    if (!code) {
+        message.textContent = "Please enter an access code.";
+        return;
+    }
+
+    message.textContent = "Verifying...";
+
+    try {
+        const response = await fetch(accessFunctionURL, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ code: code })
+        });
+
+        const result = await response.json();
+
+        if (result.valid === true) {
+            message.textContent = "Access granted! Welcome to EXAMHUB.";
+        } else {
+            message.textContent = result.message || "Invalid access code.";
+        }
+
+    } catch (error) {
+        console.error(error);
+        message.textContent = "Server error. Please try again.";
+    }
+});
+
+
